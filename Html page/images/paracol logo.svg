@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+  <!-- Transparent background (no rect) -->
+  <defs>
+    <style>
+      .blue { fill: #175fb8; }
+      .blue-stroke { fill: none; stroke: #175fb8; stroke-width: 24; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- Wheel (stroke with two small gaps using dasharray) -->
+  <g transform="translate(40,40)">
+    <!-- outer wheel stroke with gaps -->
+    <circle class="blue-stroke" cx="130" cy="140" r="70" stroke-dasharray="180 24 160 24" />
+    <!-- inner cutout to match the original style (solid white hole, but since SVG is transparent, this is transparent) -->
+    <circle cx="130" cy="140" r="40" fill="none" />
+  </g>
+
+  <!-- Person head -->
+  <circle class="blue" cx="210" cy="50" r="18" />
+
+  <!-- Torso / arm (rounded rectangle style using path) -->
+  <path class="blue" d="M160 70
+                       q 0 20 0 40
+                       h 48
+                       q 12 0 18 8
+                       q 6 8 2 18
+                       l -18 34
+                       q -4 10 -14 10
+                       h -18
+                       q -6 0 -8 -6
+                       q -2 -6 2 -10
+                       l 10 -10
+                       q 6 -6 4 -12
+                       q -2 -6 -10 -6
+                       h -20
+                       q -6 0 -8 -6
+                       q -2 -6 2 -10
+                       z" />
+
+  <!-- Leg projecting down (simple rounded rectangle) -->
+  <path class="blue" d="M190 140
+                       l 34 0
+                       q 6 0 10 6
+                       q 4 6 0 12
+                       l -12 32
+                       q -4 10 -14 10
+                       h -6
+                       q -8 0 -10 -6
+                       l -6 -26
+                       q -2 -8 6 -12
+                       z" />
+
+  <!-- Arm bent backwards (top left) -->
+  <path class="blue" d="M122 28
+                       q -12 0 -24 12
+                       q -12 12 -12 24
+                       q 0 10 12 10
+                       q 10 0 18 -6
+                       l 22 -20
+                       q 6 -6 6 -12
+                       q 0 -6 -8 -6
+                       z" />
+
+  <!-- Small accents to refine intersections (optional) -->
+  <!-- Keep artwork single-color blue so it overlays cleanly on any background -->
+</svg>
